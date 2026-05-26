@@ -1,0 +1,6 @@
+{
+  "name": "Smart Souvenir RFID System",
+  "description": "Sistem transaksi terdistribusi berbasis RFID untuk manajemen inventaris kerajinan lokal secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
